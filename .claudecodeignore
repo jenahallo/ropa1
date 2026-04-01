@@ -1,0 +1,19 @@
+# Ignoruj git a systémové soubory
+.git/
+.DS_Store
+
+# Ignoruj závislosti (tohle je nejdůležitější!)
+node_modules/
+__pycache__/
+venv/
+env/
+
+# Ignoruj velké buildy a logy
+dist/
+build/
+*.log
+
+# Ignoruj obrázky a velké datasety (pokud je nepotřebuje analyzovat)
+*.png
+*.jpg
+*.csv
